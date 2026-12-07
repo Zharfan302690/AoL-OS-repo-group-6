@@ -1,1 +1,1 @@
-# AoL-OS-repo-group-6
+# AoL_OS_FashionMNIST_Group 6
