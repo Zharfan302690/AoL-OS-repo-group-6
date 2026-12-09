@@ -1,1 +1,1 @@
-# AoL_OS_FashionMNIST_Group 6
+# AoL_OS_Group 6
